@@ -38,5 +38,6 @@ Branches currently in this repository:
 - `upstream/gl_sim_fix`
 - `upstream/main`
 - `upstream/nuclear_reactor`
+- `upstream/template_update`
 
 This README is generated from [`bench.yaml`](bench.yaml); do not edit it by hand.
