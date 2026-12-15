@@ -36,6 +36,7 @@ Branches currently in this repository:
 - `upstream/eth_4port`
 - `upstream/exclude_prn_dly_cell`
 - `upstream/gl_sim_fix`
+- `upstream/jtag`
 - `upstream/main`
 - `upstream/nuclear_reactor`
 - `upstream/template_update`
