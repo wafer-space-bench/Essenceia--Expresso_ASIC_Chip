@@ -18,7 +18,7 @@ tapeouts:
   tag: wafer.space/ws-run2/CAFE
   branch: tapeout/wafer.space/ws-run2/CAFE
   page: https://wafer.space/ws-run2/
-generated: '2026-12-15T23:05:00Z'
+generated: '2026-12-17T09:49:40Z'
 tooling: https://github.com/wafer-space/wafer.space-bench
 index: https://wafer-space-bench.github.io
 branches:
@@ -31,6 +31,7 @@ branches:
 - upstream/exclude_prn_dly_cell
 - upstream/gl_sim_fix
 - upstream/jtag
+- upstream/jtag_mertric
 - upstream/main
 - upstream/nuclear_reactor
 - upstream/template_update

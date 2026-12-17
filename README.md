@@ -37,6 +37,7 @@ Branches currently in this repository:
 - `upstream/exclude_prn_dly_cell`
 - `upstream/gl_sim_fix`
 - `upstream/jtag`
+- `upstream/jtag_mertric`
 - `upstream/main`
 - `upstream/nuclear_reactor`
 - `upstream/template_update`
